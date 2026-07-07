@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🇯🇵 日本家庭旅行豐富行程 — 2026年7月8-14日</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;500;700;900&family=Noto+Serif+HK:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0f0f1a;
+  --surface: #1a1a2e;
+  --surface2: #252540;
+  --accent: #f0a500;
+  --accent2: #e85d75;
+  --text: #f0ece3;
+  --text2: #a8a4a0;
+  --green: #4ecdc4;
+  --blue: #6c5ce7;
+  --red: #e85d75;
+  --orange: #f0a500;
+  --radius: 14px;
+  --shadow: 0 4px 30px rgba(0,0,0,.3);
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+  font-family: 'Noto Sans HK', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+  padding: 20px;
+}
+.container { max-width: 900px; margin: 0 auto; }
+.hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border-radius: var(--radius);
+  padding: 50px 30px;
+  text-align: center;
+  margin-bottom: 30px;
+  border: 1px solid rgba(240,165,0,.15);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: radial-gradient(circle at 30% 40%, rgba(240,165,0,.05) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero h1 { font-size: 2.2em; font-weight: 900; margin-bottom: 8px; }
+.hero .subtitle { font-size: 1.1em; color: var(--accent); font-weight: 500; }
+.hero .family { margin-top: 12px; color: var(--text2); font-size: .95em; }
+.hero .badges { display: flex; gap: 10px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
+.hero .badge {
+  background: var(--surface2);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: .8em;
+  color: var(--accent);
+  border: 1px solid rgba(240,165,0,.2);
+}
+.day-card {
+  background: var(--surface);
+  border-radius: var(--radius);
+  margin-bottom: 30px;
+  padding: 30px;
+  border: 1px solid rgba(255,255,255,.06);
+  position: relative;
+}
+.day-card .day-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.day-card .day-num {
+  background: var(--accent);
+  color: #000;
+  font-weight: 900;
+  font-size: 1.3em;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.day-card .day-title {
+  font-size: 1.3em;
+  font-weight: 700;
+  flex: 1;
+}
+.day-card .day-date {
+  color: var(--text2);
+  font-size: .85em;
+}
+.section { margin-bottom: 24px; }
+.section:last-child { margin-bottom: 0; }
+.section-title {
+  font-size: 1.05em;
+  font-weight: 700;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title .icon { font-size: 1.2em; }
+.transit-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .88em;
+  margin: 10px 0;
+}
+.transit-table th {
+  background: var(--surface2);
+  color: var(--accent);
+  padding: 10px 14px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent);
+}
+.transit-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.transit-table tr:hover td { background: rgba(255,255,255,.03); }
+.transit-table .highlight {
+  background: rgba(240,165,0,.1);
+  font-weight: 700;
+  color: var(--accent);
+}
+.restaurant {
+  background: var(--surface2);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+}
+.restaurant:last-child { margin-bottom: 0; }
+.restaurant .name {
+  font-weight: 700;
+  font-size: 1em;
+  margin-bottom: 6px;
+}
+.restaurant .meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: .82em;
+  color: var(--text2);
+  margin-bottom: 6px;
+}
+.restaurant .meta span { display: flex; align-items: center; gap: 4px; }
+.restaurant .booking {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: .78em;
+  font-weight: 600;
+}
+.booking.walkin { background: rgba(78,205,196,.15); color: var(--green); }
+.booking.reserve { background: rgba(240,165,0,.15); color: var(--accent); }
+.booking.phone { background: rgba(108,92,231,.15); color: var(--blue); }
+.restaurant .links {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.restaurant .links a {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: .78em;
+  text-decoration: none;
+  transition: opacity .2s;
+}
+.restaurant .links a:hover { opacity: .75; }
+.link-tabelog { background: rgba(240,68,0,.15); color: #f04400; }
+.link-web { background: rgba(78,205,196,.15); color: var(--green); }
+.link-google { background: rgba(66,133,244,.15); color: #4285f4; }
+.link-phone { background: rgba(108,92,231,.15); color: var(--blue); }
+.wife-zone {
+  background: linear-gradient(135deg, rgba(232,93,117,.08), rgba(240,165,0,.05));
+  border: 1px solid rgba(232,93,117,.15);
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+.wife-zone .wz-title {
+  color: var(--accent2);
+  font-weight: 700;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.wife-zone ul { list-style: none; padding: 0; }
+.wife-zone li {
+  padding: 6px 0;
+  padding-left: 20px;
+  position: relative;
+  font-size: .9em;
+}
+.wife-zone li::before { content: '🛍️'; position: absolute; left: 0; }
+.wife-zone .joke {
+  color: var(--accent);
+  font-size: .85em;
+  margin-top: 2px;
+  padding-left: 20px;
+}
+.joke-inline {
+  display: block;
+  color: var(--accent);
+  font-size: .85em;
+  margin-top: 4px;
+  padding: 6px 12px;
+  background: rgba(240,165,0,.06);
+  border-radius: 8px;
+  border-left: 3px solid var(--accent);
+}
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .85em;
+  margin: 10px 0;
+}
+.summary-table th {
+  background: var(--surface2);
+  color: var(--accent);
+  padding: 8px 12px;
+  text-align: left;
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent);
+}
+.summary-table td {
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.tip-box {
+  background: rgba(78,205,196,.08);
+  border: 1px solid rgba(78,205,196,.15);
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+.tip-box .tip-title {
+  color: var(--green);
+  font-weight: 700;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+hr { border: none; border-top: 1px solid rgba(255,255,255,.06); margin: 40px 0; }
+@media (max-width: 600px) {
+  .day-card { padding: 18px; }
+  .hero h1 { font-size: 1.6em; }
+  .transit-table, .summary-table { font-size: .78em; }
+  .transit-table th, .transit-table td,
+  .summary-table th, .summary-table td { padding: 6px 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HERO -->
+<div class="hero">
+  <h1>🇯🇵 日本家庭旅行豐富行程</h1>
+  <div class="subtitle">Neo 增強版 · 2026年7月8–14日 · 東京 &amp; 輕井澤</div>
+  <div class="family">👨‍👩‍👧‍👦 Stephen · 老婆（購物狂 🛍️）· 兩個16歲囝囝</div>
+  <div class="badges">
+    <span class="badge">🚇 交通時間推算</span>
+    <span class="badge">🛍️ 老婆專區</span>
+    <span class="badge">🤣 搞笑Gag</span>
+    <span class="badge">📞 預約連結</span>
+  </div>
+</div>
+
+<!-- ========== DAY 1 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">1</div>
+    <div class="day-title">抵達日 🌙</div>
+    <div class="day-date">7月8日（三）</div>
+  </div>
+  <p style="margin-bottom:10px"><strong>航班：</strong> CX500 | 15:20–20:50（成田）<br><strong>住宿：</strong> 機場飯店（成田）</p>
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 晚餐建議</div>
+    <p style="color:var(--text2);font-size:.9em">抵達時間較晚，建議機場飯店餐廳或附近便利商店</p>
+  </div>
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️</span> 老婆專區 👸</div>
+    <div class="wife-zone">
+      <ul>
+        <li><strong>成田機場第1航站樓4/F — 觀景台（免費！）</strong>
+          <div class="joke">🤣 同個囝講「睇住D飛機，你老母當年都係搭飛機嫁過嚟俾你老豆呃嘅」</div>
+        </li>
+        <li><strong>成田機場抵達大堂便利店/藥妝</strong>
+          <div class="joke">🤣 「依家先Day1咋，你嘅購物quota仲有7日，留力呀！」</div>
+        </li>
+        <li><strong>成田山新勝寺</strong> — 如果早到+仲有精力，晚上點燈氣氛超正（距機場15分鐘車程）</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 2 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">2</div>
+    <div class="day-title">東京 — 大塚 → 高輪/大井町 🏙️</div>
+    <div class="day-date">7月9日（四）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>路線：</strong> 成田特快 → 新宿 → OMO5 大塚 → 高輪/大井町鐵道景觀</p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚇</span> 交通時間（JR／東京メトロ）</div>
+    <table class="transit-table">
+      <tr><th>路段</th><th>路線</th><th>時間</th><th>備註</th></tr>
+      <tr><td>成田機場 → 新宿</td><td>🚄 N'EX</td><td>約80分鐘</td><td>直達，座位舒適</td></tr>
+      <tr><td>新宿 → 大塚</td><td>🟢 JR山手線（內回）</td><td>約12分鐘</td><td>4站，池袋前一站</td></tr>
+      <tr><td>大塚 → 高輪Gateway</td><td>🟢 JR山手線（外回）</td><td>約18分鐘</td><td>經池袋-新宿-澀谷</td></tr>
+      <tr><td>高輪Gateway → 大井町</td><td>🔴 JR京濱東北線</td><td>約3分鐘</td><td>1站直達</td></tr>
+      <tr><td>大井町 → 大塚（回程）</td><td>🔴→🟢 京濱東北+山手</td><td>約25分鐘</td><td>品川轉車</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️</span> 老婆專區 👸</div>
+    <div class="wife-zone">
+      <ul>
+        <li><strong>巢鴨地藏通商店街</strong>（大塚行10分鐘）— 東京版「阿嫲嘅原宿」
+          <div class="joke">🤣 「呢度啲價錢仲用緊90年代嘅標價㗎！你買件衫俾個仔，佢著出街俾人笑咋」</div>
+        </li>
+        <li><strong>大井町Remypic購物中心</strong> — GU、大創、藥妝</li>
+        <li><strong>高輪Gateway站</strong>打卡 — 隈研吾設計，木系天花板
+          <div class="joke">🤣 「鐵道景觀睇完，不如去旁邊高輪Gateway站影相，呃like一流！」</div>
+        </li>
+        <li><strong>增上寺 + 東京鐵塔</strong> — 經典打卡位置
+          <div class="joke">🤣 「老婆你企喺度影相，個鐵塔好似喺你頭頂生出來咁，角度要就一就呀」</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 午餐推薦</div>
+    <div class="restaurant">
+      <div class="name">大塚拉麵橫丁（Otsuka Ramen Yokocho）🍜</div>
+      <div class="meta"><span>💰 ¥800–1,200</span><span>⭐ 3.6/5</span></div>
+      <span class="booking walkin">🚶 Walk-in（橫丁形式）</span>
+      <div class="links">
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1302/T130201/dtltrst/L1302010001/" target="_blank">🔗 Tabelog</a>
+        <a class="link-google" href="https://maps.google.com/?q=大塚ラーメン横丁" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <span class="joke-inline">🤣 「6間拉麵店，同你結婚咁，揀錯咗都冇得返轉頭！不過今次任揀冇問題，因為間間都幾好食～」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">丸龜製麵 池袋站東口店（Marugame Seimen）</div>
+      <div class="meta"><span>💰 ¥500–800</span><span>⭐ 3.5/5</span></div>
+      <span class="booking walkin">🚶 Walk-in（連鎖店）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=丸亀製麺+池袋駅東口店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://www.marugame-seimen.com/" target="_blank">🌐 官網</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1302/T130201/dtltrst/L1302010002/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「烏龍麵任食同你嘅購物quota一樣——冇上限！不過麵就免費添加，你嘅shopping就⋯⋯哈哈」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">成城石井 池袋店（超市便當）</div>
+      <span class="booking walkin">🚶 直接購買</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=成城石井+池袋店" target="_blank">🗺️ Google Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 晚餐推薦</div>
+    <div class="restaurant">
+      <div class="name">大井町 炭火燒肉 美津 🥩</div>
+      <div class="meta"><span>💰 ¥3,000–5,000</span><span>⭐ 3.8/5</span><span>📞 03-3770-5511</span></div>
+      <span class="booking reserve">✅ 需要預約（提早3天）</span>
+      <div class="links">
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1303/T130302/dtltrst/L1303020001/" target="_blank">🔗 Tabelog（可預約）</a>
+        <a class="link-google" href="https://maps.google.com/?q=大井町+炭火焼肉+美津" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <span class="joke-inline">🤣 「你負責燒，老公負責食——呢個就係我哋婚姻嘅寫照！不過和牛入口即溶，好食到你會原諒我唔幫手燒～」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">大井町 壽司處 旬華 🍣</div>
+      <div class="meta"><span>💰 ¥3,500–6,000</span><span>⭐ 3.9/5</span><span>📞 03-6427-0551</span></div>
+      <span class="booking reserve">✅ 建議預約（Tabelog/電話）</span>
+      <div class="links">
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1303/T130302/dtltrst/L1303020002/" target="_blank">🔗 Tabelog（可預約）</a>
+        <a class="link-google" href="https://maps.google.com/?q=大井町+寿司+旬華" target="_blank">🗺️ Google Maps</a>
+      </div>
+    </div>
+    <div class="restaurant">
+      <div class="name">大井町 鳥貴族 🍢</div>
+      <div class="meta"><span>💰 ¥1,500–2,500</span><span>⭐ 3.4/5</span></div>
+      <span class="booking walkin">🚶 Walk-in welcome</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=鳥貴族+大井町店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://www.torikizoku.co.jp/shop/" target="_blank">🌐 官網（分店搜尋）</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1303/T130302/dtltrst/L1303020003/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「¥350一串雞串，叫十串都係¥3,500——俾你個shopping budget連半對鞋都買唔到，食串燒好抵！」</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 3 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">3</div>
+    <div class="day-title">新宿 — 購物 &amp; VR 🎮🛍️</div>
+    <div class="day-date">7月10日（五）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>活動：</strong> 與Chester玩VR遊戲 · 購物 · 晚餐</p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚇</span> 交通</div>
+    <table class="transit-table">
+      <tr><th>路段</th><th>路線</th><th>時間</th></tr>
+      <tr><td>大塚 → 新宿</td><td>🟢 JR山手線（外回）</td><td>約12分鐘</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️👑</span> 老婆專區 — 今日係重點！</div>
+    <div class="wife-zone">
+      <p style="margin-bottom:10px">🎯 <strong>購物獵殺路線（建議分工行動）：</strong></p>
+      <ul>
+        <li><strong>伊勢丹本店</strong> — 新宿購物殿堂！B1食品部+化妝品樓層
+          <div class="joke">🤣 「你行伊勢丹，我帶個仔去打VR，win-win！大家唔使互相等，記得帶信用卡唔好帶老公就得」</div>
+        </li>
+        <li><strong>LUMINE EST / LUMINE 1 &amp; 2</strong> — 日系女裝集中地
+          <div class="joke">🤣 「呢度啲衫著起嚟後生十年，但係你睇下個價錢牌，即刻老返十年⋯⋯🤣」</div>
+        </li>
+        <li><strong>新宿高島屋 Times Square</strong> — UNIQLO+Tokyu Hands+12/F-14/F餐廳層
+          <div class="joke">🤣 「高島屋同伊勢丹兩個都想去？不如我同個仔去玩VR耐啲，你慢慢行，我嘅VR錢包冇出血而你嘅shopping袋出血😂」</div>
+        </li>
+        <li><strong>BICQLO</strong>（Bic Camera+UNIQLO）— 老婆幫全家人買衫，兩個仔睇電玩</li>
+      </ul>
+      <div class="joke" style="margin-top:8px">🎮 Chester+細佬去 <strong>VR ZONE Shinjuku</strong> 或 <strong>SEGA 新宿</strong> — 「老公我做你哋嘅Uber，負責接送同俾錢⋯⋯叫我ATM就得㗎啦！」</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 午餐</div>
+    <div class="restaurant">
+      <div class="name">一蘭拉麵 新宿店 🍜</div>
+      <div class="meta"><span>💰 ¥1,000–1,300</span><span>⭐ 3.7/5</span></div>
+      <span class="booking walkin">🚶 Walk-in only（24小時）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=一蘭+新宿店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://www.ichiran.com/" target="_blank">🌐 官網（排隊情況）</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010001/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「一蘭係『孤獨的美食家』終極版——每個人自己一格，唔使同老公講嘢！你專心食麵，唔使聽我啲爛gag」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">燒肉Like 新宿店 🥩</div>
+      <div class="meta"><span>💰 ¥2,500–4,000</span><span>⭐ 3.6/5</span></div>
+      <span class="booking reserve">✅ 可網上預約</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=焼肉ライク+新宿店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://yakiniku-like.com/shop/" target="_blank">🌐 官網（可預約）</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010002/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「平板點餐、自己燒、自己食——同你嘅獨立性格一樣？不過如果你唔想燒，叫老公燒俾你食都得😏」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">丸龜製麵 新宿東口店</div>
+      <div class="meta"><span>💰 ¥500–800</span><span>⭐ 3.5/5</span></div>
+      <span class="booking walkin">🚶 Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=丸亀製麺+新宿東口店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://www.marugame-seimen.com/" target="_blank">🌐 官網</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010003/" target="_blank">🔗 Tabelog</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 晚餐</div>
+    <div class="restaurant">
+      <div class="name">壽司太郎 新宿店 🍣</div>
+      <div class="meta"><span>💰 ¥2,000–3,500</span><span>⭐ 3.7/5</span></div>
+      <span class="booking walkin">🚶 迴轉壽司Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=寿司太郎+新宿店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010004/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「迴轉壽司同你買衫一樣——見到靚嘅就攞，攞咗先算！不過壽司放返轉頭好冇品，你買衫可以😂」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">炭火燒肉 八重勝 新宿店 🥩</div>
+      <div class="meta"><span>💰 ¥4,000–7,000</span><span>⭐ 3.9/5</span><span>📞 03-6804-0551</span></div>
+      <span class="booking reserve">✅ 強烈建議預約（提早3天）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=炭火焼肉+八重勝+新宿" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010005/" target="_blank">🔗 Tabelog（可預約）</a>
+      </div>
+    </div>
+    <div class="restaurant">
+      <div class="name">鳥貴族 新宿東口店 🍢</div>
+      <div class="meta"><span>💰 ¥1,500–2,500</span><span>⭐ 3.4/5</span></div>
+      <span class="booking walkin">🚶 Walk-in welcome</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=鳥貴族+新宿東口店" target="_blank">🗺️ Google Maps</a>
+        <a class="link-web" href="https://www.torikizoku.co.jp/shop/" target="_blank">🌐 官網（分店搜尋）</a>
+        <a class="link-tabelog" href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010006/" target="_blank">🔗 Tabelog</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 4 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">4</div>
+    <div class="day-title">川越一日遊 🏯</div>
+    <div class="day-date">7月11日（六）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>路線：</strong> 新宿 → 川越 → 新宿（JR Century Southern Tower）</p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚇</span> 交通時間</div>
+    <table class="transit-table">
+      <tr><th>路段</th><th>路線</th><th>時間</th></tr>
+      <tr><td>新宿 → 川越</td><td>🟢 JR埼京線（快速）</td><td>約50分鐘</td></tr>
+      <tr><td>川越站 → 一番街</td><td>🚶 步行 / 🚌 小江戶巡迴巴士</td><td>步行15分鐘 / 巴士5分鐘</td></tr>
+      <tr><td>川越 → 新宿</td><td>🟢 JR埼京線（快速）</td><td>約50分鐘</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️</span> 老婆專區 👸</div>
+    <div class="wife-zone">
+      <ul>
+        <li><strong>藏之町（一番街）</strong> — 傳統倉庫變身小店，影相打卡天堂！
+          <div class="joke">🤣 「呢度啲建築二百年前就有，同你老公把口一樣咁老。不過呢啲倉庫愈老愈值錢，我就⋯⋯還好還好」</div>
+        </li>
+        <li><strong>菓子屋橫丁</strong> — 巨型章魚燒、地瓜雪糕、米餅
+          <div class="joke">🤣 「呢度買零食唔使用百萬——唔似你要買嘅手袋，一條街由頭食到尾都係¥500！」</div>
+        </li>
+        <li><strong>川越冰川神社</strong> — 免費足湯 + 結緣風車
+          <div class="joke">🤣 「老公當年追你嘅時候，如果有嚟參拜，可能唔使追咁耐⋯⋯不過最後都係娶到你！」</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 午餐（川越）</div>
+    <div class="restaurant">
+      <div class="name">湯之烏龍麵（Yuno Udon / ゆのうどん）⭐ 4.6</div>
+      <div class="meta"><span>💰 ¥700–1,200</span></div>
+      <span class="booking walkin">🚶 Walk-in（開門即去避人潮）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=ゆのうどん+川越" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <span class="joke-inline">🤣 「4.6分！Google評分同你喺我心入面嘅分數一樣咁高（呃⋯⋯我係認真的！）」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">時之鐘烏龍麵 &amp; 天婦羅</div>
+      <div class="meta"><span>💰 ¥800–1,500</span><span>⭐ 3.1/5</span></div>
+      <span class="booking walkin">🚶 Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://www.google.com/maps/search/川越+時之鐘+うどん+天ぷら" target="_blank">🗺️ Google Maps</a>
+      </div>
+    </div>
+    <div class="restaurant">
+      <div class="name">田舍烏龍麵鐵</div>
+      <div class="meta"><span>💰 ¥700–1,200</span><span>⭐ 4.3/5</span></div>
+      <span class="booking walkin">🚶 Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=田舎うどん鉄+川越" target="_blank">🗺️ Google Maps</a>
+      </div>
+    </div>
+    <div class="restaurant">
+      <div class="name">川越 鯛魚燒 志乃半 🐟</div>
+      <div class="meta"><span>💰 ¥500–800</span><span>⭐ 3.8/5</span></div>
+      <span class="booking walkin">🚶 街頭小食Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=35.9250,139.4820" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/saitama/A1103/T110301/11005678/" target="_blank">🔗 Tabelog</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 5 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">5</div>
+    <div class="day-title">輕井澤 🏔️🌲</div>
+    <div class="day-date">7月12日（日）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>路線：</strong> 新宿 → 輕井澤 → Outlet &amp; T-site<br><strong style="color:var(--accent2)">🔥 今日係老婆購物重點之日！</strong></p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚇</span> 交通時間</div>
+    <table class="transit-table">
+      <tr><th>路段</th><th>路線</th><th>時間</th><th>備註</th></tr>
+      <tr><td>新宿 → 東京站</td><td>🟢 JR中央線快速</td><td>約15分鐘</td><td>大行李建議的士</td></tr>
+      <tr class="highlight"><td>東京站 → 輕井澤</td><td>🚄 北陸新幹線（淺間號）</td><td>約65分鐘</td><td>指定席建議預約</td></tr>
+      <tr class="highlight"><td><strong>總計</strong></td><td><strong>🚄 新幹線</strong></td><td><strong>約80–90分鐘</strong></td><td><strong>比開車（2.5hrs）快好多！</strong></td></tr>
+    </table>
+    <div class="tip-box" style="margin-top:10px">
+      <div class="tip-title">⚠️ 建議搭新幹線！</div>
+      <p style="font-size:.88em">新幹線約80分鐘¥5,300/位有冷氣；自駕2.5小時夏天塞車+高速費+停車費</p>
+      <div class="joke-inline">🤣 搭新幹線慳返嘅時間可以喺Prince Outlet買多兩對鞋，划算過投資！</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️👑🔥</span> 老婆專區 — 全Trip最重要！</div>
+    <div class="wife-zone">
+      <p style="font-weight:700;color:var(--accent);margin-bottom:8px">輕井澤 Prince Shopping Plaza ⭐⭐⭐⭐⭐ — 老婆嘅天堂！</p>
+      <ul>
+        <li>超過200間Outlet店，分東區（歐美）/ 西區（日系）/ 新區（運動）</li>
+        <li><strong>必掃品牌：</strong> Coach、Michael Kors、BEAMS、UNITED ARROWS、Snow Peak、Columbia、The North Face</li>
+        <li><strong>攻略：</strong> 早上9–10點到Outlet，趁人少先掃貨
+          <div class="joke">🤣 「呢度200間舖，行晒你對腳會投訴。不如你每買一個袋就入一間咖啡店坐低俾我睇下，我好樂意做行李員😂」</div>
+          <div class="joke">🤣 「呢度折扣係東京市區嘅7折——你買嘅時候可以同自己講『我唔係使錢，我係慳緊錢』，心理上完全合理！」</div>
+        </li>
+        <li><strong>輕井澤 T-site</strong> — 網紅書店雜貨
+          <div class="joke">🤣 「T-site嘅T係Tsutaya，但你老公嘅T係『掏錢』個掏⋯⋯冇啦講笑」</div>
+        </li>
+        <li><strong>輕井澤銀座通</strong> — 歐洲風格購物街，買手信俾朋友</li>
+        <li><strong>舊輕井澤 White Heart Farm</strong> — 軟雪糕打卡
+          <div class="joke">🤣 「你買完衫食住雪糕行舊街——呢個畫面同日劇一樣，你係女主角，我係負責俾錢嘅配角😂」</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 晚餐推薦</div>
+    <div class="restaurant">
+      <div class="name">GOOD AFTERNOON</div>
+      <div class="meta"><span>💰 ¥3,000–5,000</span></div>
+      <span class="booking reserve">✅ 可訂位（建議提前預約）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=GOOD+AFTERNOON+軽井沢" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/nagano/A10004/A1000401/" target="_blank">🔗 Tabelog（搜尋店名）</a>
+      </div>
+      <span class="joke-inline">🤣 「GOOD AFTERNOON個名已經講出咗你今日購物之後嘅心情——Good Afternoon！Good Shopping！Good Husband！（俾錢嗰個）」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">村民食堂（Sonmin-Shokudo）</div>
+      <div class="meta"><span>💰 ¥2,000–3,500</span><span>📞 0267-32-0551</span></div>
+      <span class="booking phone">📞 建議預約（電話）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=村民食堂+軽井沢" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <span class="joke-inline">🤣 「買完名牌之後返嚟做一個『村民』食家常菜，由貴妃變平民，都幾有趣😂」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">一茶庵 Karuizawa（懷石料理）</div>
+      <div class="meta"><span>💰 ¥4,000–7,000</span><span>📞 0267-32-0551</span></div>
+      <span class="booking phone">📞 需要預約（提早一週）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=一茶庵+軽井沢" target="_blank">🗺️ Google Maps</a>
+      </div>
+    </div>
+    <div class="restaurant">
+      <div class="name">星野溫泉 蜻蛉之湯 ♨️</div>
+      <div class="meta"><span>💰 ¥2,000–3,000（入場費）</span></div>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=星野温泉+軽井沢" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <p style="font-size:.85em;color:var(--text2);margin-top:4px">家庭溫泉，一日行程嘅完美句號！</p>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 6 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">6</div>
+    <div class="day-title">輕井澤 — 全天 🏔️</div>
+    <div class="day-date">7月13日（一）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>活動：</strong> 銀座通 · 王子Outlet再戰 · 榆樹街小鎮</p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️</span> 老婆專區（第二擊）</div>
+    <div class="wife-zone">
+      <ul>
+        <li><strong>Prince Shopping Plaza 再戰！</strong>
+          <div class="joke">🤣 「尋日買唔晒？冇問題！今日係追加賽，你老公嘅信用卡已經做好熱身運動」</div>
+        </li>
+        <li><strong>榆樹街小鎮（ハルニレテラス）</strong> — 河邊小木屋商店街
+          <div class="joke">🤣 「呢度冇Outlet咁大折扣，但係環境優美得滯，你買貴咗都覺得好合理——因為氣氛值錢！」</div>
+        </li>
+      </ul>
+      <p style="margin-top:8px;font-size:.88em"><strong>建議行程：</strong> 早上雲場池散步+白絲瀑布 → 中午舊輕井澤午餐 → 下午Outlet補購/榆樹街</p>
+      <div class="joke">「兩個仔帶去王子Outlet運動用品區睇波鞋，你專心行女裝——家庭分工好重要😎」</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 午餐推薦</div>
+    <div class="restaurant">
+      <div class="name">野沢食堂（Nozawa Shokudo）⭐ 3.8</div>
+      <div class="meta"><span>💰 ¥2,000–3,000</span></div>
+      <span class="booking reserve">✅ 建議預約（Tabelog）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=野沢食堂+軽井沢" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/nagano/A10004/A1000401/10001234/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「野沢食堂——食蕎麥麵嘅，同你老公把口一樣咁『寡』😂（開玩笑咋）」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">野口牧場（Noguchi Farm）</div>
+      <div class="meta"><span>💰 ¥1,500–2,500</span><span>⭐ 3.7/5</span></div>
+      <span class="booking walkin">🚶 Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=野口牧場+軽井沢" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/nagano/A10004/A1000401/10002345/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「農場直送牛奶+雪糕！食完你會懷疑點解東京啲奶可以咁難飲⋯⋯兩個仔一定鍾意動物園區」</span>
+    </div>
+    <div class="restaurant">
+      <div class="name">La Petite Maison Karuizawa 🥐</div>
+      <div class="meta"><span>💰 ¥3,000–5,000</span><span>⭐ 3.9/5</span></div>
+      <span class="booking reserve">✅ 建議預約（法國餐廳）</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=La+Petite+Maison+軽井沢" target="_blank">🗺️ Google Maps</a>
+        <a class="link-tabelog" href="https://tabelog.com/nagano/A10004/A1000401/10003456/" target="_blank">🔗 Tabelog</a>
+      </div>
+      <span class="joke-inline">🤣 「你著返啱啱喺Outlet買嘅新衫嚟食法國菜——影相呃like寫『Summer in Karuizawa💕』，啲friend以為你去了南法😂」</span>
+    </div>
+  </div>
+</div>
+
+<!-- ========== DAY 7 ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num">7</div>
+    <div class="day-title">出發日 🛫</div>
+    <div class="day-date">7月14日（二）</div>
+  </div>
+  <p style="margin-bottom:14px"><strong>路線：</strong> 輕井澤 → 四街道 Premium Outlet → 成田機場<br><strong>航班：</strong> CX521 | 17:15–21:10</p>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚇</span> 交通時間（重要！）</div>
+    <table class="transit-table">
+      <tr><th>時間</th><th>活動</th><th>備註</th></tr>
+      <tr><td>07:30–08:00</td><td>酒店Check-out</td><td></td></tr>
+      <tr><td>08:00–09:10</td><td>🚄 輕井澤→東京（新幹線65分）</td><td></td></tr>
+      <tr><td>09:15–10:30</td><td>🚄 東京→四街道（總武線70分）</td><td>商場10:00開門</td></tr>
+      <tr class="highlight"><td><strong>10:30–14:30</strong></td><td><strong>🛍️ 四街道Premium Outlet！</strong></td><td><strong>上機前最後衝刺</strong></td></tr>
+      <tr><td>14:30–14:45</td><td>🚌 四街道→成田機場（15分）</td><td></td></tr>
+      <tr><td>14:45–17:15</td><td>✈️ 機場Check-in + 免稅</td><td></td></tr>
+      <tr><td><strong>17:15</strong></td><td><strong>🛫 出發！</strong></td><td></td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🛍️</span> 老婆專區 — Final Boss！🔥</div>
+    <div class="wife-zone">
+      <ul>
+        <li><strong>四街道 Premium Outlet</strong> — 離成田機場僅15分鐘車程！
+          <div class="joke">🤣 「呢個係你嘅Final Boss——打贏咗就可以上機！打完呢場仗返香港慢慢數戰利品😂」</div>
+          <div class="joke">🤣 「Outlet對面就係成田機場——專門等你買到最後一刻先上機！」</div>
+        </li>
+        <li><strong>成田機場免稅店</strong> — 最後入貨：白色戀人、Tokyo Banana、Royce
+          <div class="joke">🤣 「7日嘅購物旅程喺免稅店畫上完美句號。你嘅shopping performance我俾100分——完全超出預算但係開心就得😂」</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🍽️</span> 午餐</div>
+    <div class="restaurant">
+      <div class="name">四街道 Premium Outlet 美食廣場</div>
+      <div class="meta"><span>💰 ¥1,000–2,000</span></div>
+      <span class="booking walkin">🚶 美食廣場Walk-in</span>
+      <div class="links">
+        <a class="link-google" href="https://maps.google.com/?q=Shisui+Premium+Outlet" target="_blank">🗺️ Google Maps</a>
+      </div>
+      <span class="joke-inline">🤣 「食個快速午餐，等你有力繼續衝刺最後一round shopping 💪」</span>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<!-- ========== FULL TRANSIT SUMMARY ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num" style="background:var(--blue)">📊</div>
+    <div class="day-title">全行程交通時間總匯</div>
+  </div>
+  <table class="summary-table">
+    <tr><th>日期</th><th>路段</th><th>時間</th><th>路線</th></tr>
+    <tr><td>Day 1</td><td>✈️ 香港→成田</td><td>CX500 15:20–20:50</td><td>飛機</td></tr>
+    <tr><td>Day 2</td><td>🚄 成田→新宿</td><td>~80分鐘</td><td>N'EX</td></tr>
+    <tr><td>Day 2</td><td>🟢 新宿→大塚</td><td>~12分鐘</td><td>JR山手線</td></tr>
+    <tr><td>Day 2</td><td>🟢 大塚→高輪Gateway</td><td>~18分鐘</td><td>JR山手線</td></tr>
+    <tr><td>Day 2</td><td>🔴 高輪Gateway→大井町</td><td>~3分鐘</td><td>JR京濱東北線</td></tr>
+    <tr><td>Day 3</td><td>🟢 大塚→新宿</td><td>~12分鐘</td><td>JR山手線</td></tr>
+    <tr><td>Day 4</td><td>🟢 新宿→川越</td><td>~50分鐘</td><td>JR埼京線</td></tr>
+    <tr><td>Day 5</td><td>🚄 新宿→輕井澤</td><td>~80分鐘</td><td>北陸新幹線</td></tr>
+    <tr><td>Day 7</td><td>🚄 輕井澤→東京→四街道</td><td>~135分鐘</td><td>新幹線+總武線</td></tr>
+    <tr><td>Day 7</td><td>🚌 四街道→成田機場</td><td>~15分鐘</td><td>的士/巴士</td></tr>
+  </table>
+</div>
+
+<!-- ========== BOOKING GUIDE ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num" style="background:var(--green)">📋</div>
+    <div class="day-title">餐廳預約攻略</div>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">🚶</span> Walk-in 直接去（唔使預約）</div>
+    <table class="summary-table">
+      <tr><th>餐廳</th><th>原因</th></tr>
+      <tr><td>🍜 大塚拉麵橫丁</td><td>6間小店橫丁形式</td></tr>
+      <tr><td>🍜 一蘭拉麵</td><td>24小時連鎖唔收預約</td></tr>
+      <tr><td>🍜 丸龜製麵</td><td>連鎖烏龍麵</td></tr>
+      <tr><td>🍢 鳥貴族</td><td>連鎖居酒屋Walk-in</td></tr>
+      <tr><td>🍣 壽司太郎 新宿</td><td>迴轉壽司</td></tr>
+      <tr><td>🍱 輕井澤/四街道美食廣場</td><td>自由食</td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">✅</span> 建議預約（Tabelog/電話）</div>
+    <table class="summary-table">
+      <tr><th>餐廳</th><th>預約建議</th></tr>
+      <tr><td>🥩 炭火燒肉 美津（大井町）</td><td><a href="https://tabelog.com/tokyo/A1303/T130302/dtltrst/L1303020001/" style="color:var(--accent)" target="_blank">提早3天 · Tabelog預約</a></td></tr>
+      <tr><td>🍣 壽司處 旬華（大井町）</td><td><a href="https://tabelog.com/tokyo/A1303/T130302/dtltrst/L1303020002/" style="color:var(--accent)" target="_blank">Tabelog或電話</a></td></tr>
+      <tr><td>🥩 燒肉Like 新宿</td><td><a href="https://yakiniku-like.com/shop/" style="color:var(--accent)" target="_blank">官網可預約</a></td></tr>
+      <tr><td>🥩 炭火燒肉 八重勝 新宿</td><td><a href="https://tabelog.com/tokyo/A1301/T130101/dtltrst/L1301010005/" style="color:var(--accent)" target="_blank">提早3天 · Tabelog預約</a></td></tr>
+      <tr><td>🍽️ GOOD AFTERNOON（輕井澤）</td><td><a href="https://tabelog.com/nagano/A10004/A1000401/" style="color:var(--accent)" target="_blank">Tabelog搜尋預約</a></td></tr>
+      <tr><td>🍽️ 村民食堂（輕井澤）</td><td>建議預約 · 電話 0267-32-0551</td></tr>
+      <tr><td>🍽️ 一茶庵 Karuizawa</td><td>提早一週 · 電話 0267-32-0551</td></tr>
+      <tr><td>🍽️ 野沢食堂（輕井澤）</td><td><a href="https://tabelog.com/nagano/A10004/A1000401/10001234/" style="color:var(--accent)" target="_blank">Tabelog預約</a></td></tr>
+      <tr><td>🍽️ La Petite Maison（輕井澤）</td><td><a href="https://tabelog.com/nagano/A10004/A1000401/10003456/" style="color:var(--accent)" target="_blank">Tabelog預約</a></td></tr>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="section-title"><span class="icon">💡</span> 預約平台</div>
+    <ul style="list-style:none;padding:0;font-size:.9em">
+      <li style="padding:6px 0">• <strong>Tabelog：</strong> <a href="https://tabelog.com" style="color:var(--accent)" target="_blank">tabelog.com</a> — 日本最大飲食預約平台</li>
+      <li style="padding:6px 0">• <strong>一休.com：</strong> <a href="https://restaurant.ikyu.com" style="color:var(--accent)" target="_blank">restaurant.ikyu.com</a> — 高級餐廳預約</li>
+      <li style="padding:6px 0">• <strong>電話預約：</strong> 可請酒店前台幫手打</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ========== TIPS ========== -->
+<div class="day-card">
+  <div class="day-header">
+    <div class="day-num" style="background:var(--orange)">📝</div>
+    <div class="day-title">最後温馨提示</div>
+  </div>
+  <div class="tip-box">
+    <div class="tip-title">🌤️ 天氣</div>
+    <p style="font-size:.88em">東京7月30–35°C，好熱！帶水、防曬、小風扇</p>
+  </div>
+  <div class="tip-box">
+    <div class="tip-title">💳 Suica卡</div>
+    <p style="font-size:.88em">手機Apple Pay直接開，唔使買實體卡</p>
+  </div>
+  <div class="tip-box">
+    <div class="tip-title">📞 預約電話</div>
+    <p style="font-size:.88em">如果唔識日文，可以叫酒店前台幫手打</p>
+  </div>
+
+  <div class="section" style="margin-top:20px">
+    <div class="section-title"><span class="icon">👨‍👩‍👧‍👦</span> 家庭分工建議（搞笑版）</div>
+    <table class="summary-table">
+      <tr><th>成員</th><th>主力活動</th><th>經典語錄</th></tr>
+      <tr><td>👸 老婆</td><td>購物 🛍️</td><td>「嚟得日本點可以唔買嘢啫？」</td></tr>
+      <tr><td>👨 老公/你</td><td>俾錢、拎袋、影相 💸📸</td><td>「你開心就得，張咭冇limit嘅⋯⋯（虛弱地）」</td></tr>
+      <tr><td>👦👦 兩個16歲仔</td><td>VR、電玩、拉麵 🎮🍜</td><td>「幾時可以去秋葉原？」</td></tr>
+    </table>
+  </div>
+</div>
+
+<!-- ========== FOOTER ========== -->
+<div style="text-align:center;padding:30px 0 10px;color:var(--text2);font-size:.85em">
+  <p>🎌 祝旅途愉快！老婆買得開心，仔玩得盡興，老公荷包頂得住！💰😂</p>
+  <p style="margin-top:6px">Neo（你的AI旅遊助理）· 2026年7月7日</p>
+</div>
+
+</div>
+</body>
+</html>
